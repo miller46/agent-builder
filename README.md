@@ -39,6 +39,18 @@ With data in `data/` (bio, articles, influences) — it analyzes and extracts. W
 
 Builds memories.md — the specific facts an agent needs when going deep. Technology internals, throughput numbers, domain heuristics. Stuff you'd put in a vector database for retrieval.
 
+## Input Data
+
+Drop source material into `data/` before running `/agent-builder` — the more you provide, the less interviewing it needs to do.
+
+| File | Purpose |
+|------|---------|
+| `data/bio.md` | **Start here.** Who the agent is, what domain it operates in, what it's for. This anchors everything else. |
+| `data/sources/` | Articles, essays, deep dives, reference material — anything that shows how the agent should think. |
+| `data/influences.md` | Intellectual influences, frameworks, thinkers that shape the agent's reasoning. |
+
+No data? That's fine — it'll interview you instead.
+
 ## File Structure
 
 ```
@@ -47,7 +59,7 @@ your-agent/
 ├── SOUL.md              ← Decision logic, heuristics, red lines
 ├── memories.md          ← Specific facts, numbers, patterns
 ├── data/
-│   ├── bio.md           ← Basic role and focus
+│   ├── bio.md           ← Start here: who the agent is
 │   ├── sources/         ← Articles, deep dives, reference material
 │   └── influences.md    ← Intellectual influences
 └── examples/
@@ -75,5 +87,5 @@ The test: can you predict how this agent would decide on a new problem? If not, 
 
 <p align="center">
   <em>Composable, forkable, evolvable agent expertise.</em><br>
-  Works with Claude Code (just put SOUL.md and IDENTITY.md into CLAUDE.md, OpenClaw, and any agent that can read markdown.
+  Works with Claude Code (just put SOUL.md and IDENTITY.md into CLAUDE.md), OpenClaw, and any agent that can read markdown.
 </p>
