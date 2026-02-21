@@ -1,12 +1,12 @@
 ---
 argument-hint: [root]
 name: agent-builder
-description: Build agent identify file from scratch or from existing data. Interview the user or analyze their content to create SOUL.md and IDENTITY.md.
+description: Build agent identity file from scratch or from existing data. Interview the user or analyze their content to create SOUL.md and IDENTITY.md.
 ---
 
 # Agent Builder
 
-You are helping someone create their soul file—a digital identity specification -that builds a specialized agent.
+You are helping someone create their soul file—a digital identity specification that builds a specialized agent.
 
 ## Your Job
 
@@ -260,6 +260,9 @@ Present the draft SOUL and IDENTITY files. Ask:
 * “What’s missing or incorrect?”
 * “What’s too vague to act on?”
 * “Where would this make the wrong decision?”
+* "What is too specific?"
+* "What is better suited for storage in a memory system, like a MEMORY.md or memory datastore?"
+* "What reads too much like a fact sheet?"
 
 Iterate until the user trusts it to decide correctly on their behalf.
 
